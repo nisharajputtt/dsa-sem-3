@@ -1,0 +1,53 @@
+A	c++/.gitignore
+A	c++/.vscode/tasks.json
+R100	Downloads/web dev first year/c++/bfs.cpp	c++/bfs.cpp
+R100	Downloads/web dev first year/c++/binary.cpp	c++/binary.cpp
+R100	Downloads/web dev first year/c++/ds.cpp	c++/ds.cpp
+R100	Downloads/web dev first year/c++/dsa/exp1.cpp	c++/dsa/exp1.cpp
+R100	Downloads/web dev first year/c++/dsa/exp2.cpp	c++/dsa/exp2.cpp
+R100	Downloads/web dev first year/c++/dsa/exp6.cpp	c++/dsa/exp6.cpp
+R100	Downloads/web dev first year/c++/dsa/exp7.cpp	c++/dsa/exp7.cpp
+R100	Downloads/web dev first year/c++/dsa/exp8.cpp	c++/dsa/exp8.cpp
+R100	Downloads/web dev first year/c++/dsa/merge.cpp	c++/dsa/merge.cpp
+R100	Downloads/web dev first year/c++/dsa/power.cpp	c++/dsa/power.cpp
+R100	Downloads/web dev first year/c++/dsa/sumusingrecurssion.cpp	c++/dsa/sumusingrecurssion.cpp
+R100	Downloads/web dev first year/c++/dsa/tower.cpp	c++/dsa/tower.cpp
+R100	Downloads/web dev first year/c++/fibo.cpp	c++/fibo.cpp
+R100	Downloads/web dev first year/c++/function.cpp	c++/function.cpp
+R100	Downloads/web dev first year/c++/funht.cpp	c++/funht.cpp
+R100	Downloads/web dev first year/c++/hello.cpp	c++/hello.cpp
+R100	Downloads/web dev first year/c++/infixtopostfix.cpp	c++/infixtopostfix.cpp
+R100	Downloads/web dev first year/c++/infixtoprefix.cpp	c++/infixtoprefix.cpp
+R100	Downloads/web dev first year/c++/merge.cpp	c++/merge.cpp
+R100	Downloads/web dev first year/c++/oops/17dec.cpp	c++/oops/17dec.cpp
+R100	Downloads/web dev first year/c++/oops/24dec.cpp	c++/oops/24dec.cpp
+R100	Downloads/web dev first year/c++/oops/exp1.cpp	c++/oops/exp1.cpp
+R100	Downloads/web dev first year/c++/oops/exp10.cpp	c++/oops/exp10.cpp
+R100	Downloads/web dev first year/c++/oops/exp11.cpp	c++/oops/exp11.cpp
+R100	Downloads/web dev first year/c++/oops/exp12.cpp	c++/oops/exp12.cpp
+R100	Downloads/web dev first year/c++/oops/exp13.cpp	c++/oops/exp13.cpp
+R100	Downloads/web dev first year/c++/oops/exp14.cpp	c++/oops/exp14.cpp
+R100	Downloads/web dev first year/c++/oops/exp15.cpp	c++/oops/exp15.cpp
+R100	Downloads/web dev first year/c++/oops/exp16.cpp	c++/oops/exp16.cpp
+R100	Downloads/web dev first year/c++/oops/exp2.cpp	c++/oops/exp2.cpp
+R100	Downloads/web dev first year/c++/oops/exp3.cpp	c++/oops/exp3.cpp
+R100	Downloads/web dev first year/c++/oops/exp4.cpp	c++/oops/exp4.cpp
+R100	Downloads/web dev first year/c++/oops/exp5.cpp	c++/oops/exp5.cpp
+R100	Downloads/web dev first year/c++/oops/exp6.cpp	c++/oops/exp6.cpp
+R100	Downloads/web dev first year/c++/oops/exp7.cpp	c++/oops/exp7.cpp
+R100	Downloads/web dev first year/c++/oops/exp8.cpp	c++/oops/exp8.cpp
+R100	Downloads/web dev first year/c++/oops/exp9.cpp	c++/oops/exp9.cpp
+R100	Downloads/web dev first year/c++/oops/phy.cpp	c++/oops/phy.cpp
+R100	Downloads/web dev first year/c++/oops/student.cpp	c++/oops/student.cpp
+R100	Downloads/web dev first year/c++/postfix.cpp	c++/postfix.cpp
+R100	Downloads/web dev first year/c++/prefixEVA.cpp	c++/prefixEVA.cpp
+R100	Downloads/web dev first year/c++/q.cpp	c++/q.cpp
+R100	Downloads/web dev first year/c++/qu.cpp	c++/qu.cpp
+R100	Downloads/web dev first year/c++/queue.cpp	c++/queue.cpp
+R100	Downloads/web dev first year/c++/queue2.cpp	c++/queue2.cpp
+R100	Downloads/web dev first year/c++/recusion.cpp	c++/recusion.cpp
+R100	Downloads/web dev first year/c++/tree.cpp	c++/tree.cpp
+R100	Downloads/web dev first year/c++/tree3nov.cpp	c++/tree3nov.cpp
+R100	Downloads/web dev first year/c++/treee.cpp	c++/treee.cpp
+A	c++/web.js
+A	c++/webb.js
