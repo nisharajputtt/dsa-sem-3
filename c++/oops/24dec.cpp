@@ -49,7 +49,7 @@ int main(){
     Box<double>b(4.75);
     cout<<a.get()<< " "<<b.get()<<endl;
 }*/
-#include <iostream>
+/*#include <iostream>
 #include <string>
 using namespace std;
 template<class k, class v>
@@ -65,8 +65,8 @@ class record{
 int main(){
     record<int,string>r(21,"aman");
     r.show();
-}
-#include <iostream>
+}*/
+/*#include <iostream>
 //#include <string>
 using namespace std;
 template<class T,int N>
@@ -82,5 +82,62 @@ int main(){
     cout<<s.size()<<endl;
     s.set(25);
     cout<<s.first()<<endl;
+}*/
+/*#include <iostream>
+#include <utility>
+#include <string>
+using namespace std;
+int main(){
+    pair<int,string>p(21,"aman");
+    auto q = make_pair(26, string("riya"));
+    p.second = "neha";
+    cout<<p.first<<" " <<p.second<<endl;
+    cout<<q.first<<" "<<q.second<<endl;
+}*/
+/*#include <iostream>
+#include <vector>
+using namespace std;
+int main(){
+    vector<int>v = {10,20,30};
+    v.push_back(40);
+    v[1] = 25;
+    v.pop_back();
+    cout<<v.size()<<endl;
+    for(int x: v){
+        cout<<x<<" ";
+    }
+    cout<<endl;
+}*/
+/*#include <iostream>
+#include <vector>
+using namespace std;
+int main(){
+    vector <int> v ={2,4,6};
+    for(int x :v) x +=1;
+    for(int x:v) x *=2;
+    for(const int& x: v)
+        cout<<x<<" ";
+    cout<<endl; 
 }
-
+#include <iostream>
+#include <vector>
+using namespace std;
+int main(){
+    vector <int> v = {10,20,30,40};
+    v.insert(v.begin() +1, 15);
+    v.erase(v.begin() +3);
+    for(int )
+}*/
+#include <iostream>
+#include <map>
+#include <string>
+using namespace std;
+int main(){
+    map<string,int> marks;
+    marks["riya"]=80;
+    marks["neha"]=90;
+    marks["aman"]=85;
+    for(auto x:marks){
+        cout<<x.first<<" "<<x.second<<endl;
+    }
+}
