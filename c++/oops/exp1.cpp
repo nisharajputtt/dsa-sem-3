@@ -10,7 +10,7 @@ class Student
 public:
     void input()
     {
-    cout << "Enter Name: ";
+    cout << "Enter  your Name: ";
     cin >> name;
     cout << "Enter Roll Number: ";
     cin >> rollNo;
